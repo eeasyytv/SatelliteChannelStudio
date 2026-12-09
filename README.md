@@ -9,6 +9,8 @@ Windows app for editing satellite receiver channel files (db15S): open a channel
 - **الإصدار / Version:** 2.0.4
 - **النظام / Platform:** Windows فقط (Windows only) — لا يوجد إصدار لماك أو لينكس.
 - **التثبيت / Install:** فك الضغط وشغّل الـ exe. مفيش تثبيت ومفيش ملفات على النظام.
+- **فيديو البرنامج:** [شاهد البرنامج شغال على يوتيوب](https://youtu.be/jiDxuV06iDE)
+- **Program video:** [watch the program running on YouTube](https://youtu.be/jiDxuV06iDE)
 
 ## التحميل
 
