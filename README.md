@@ -1,4 +1,4 @@
-# Satellite Channel Studio
+# SatelliteChannelStudio
 
 **العربية** · [English](#english)
 
@@ -12,7 +12,7 @@ Windows app for editing satellite receiver channel files (db15S): open a channel
 
 ## التحميل
 
-أحدث إصدار دايمًا هنا: [صفحة الإصدارات](https://github.com/eeasyytv/satellite-channel-studio/releases/latest)
+أحدث إصدار دايمًا هنا: [صفحة الإصدارات](https://github.com/eeasyytv/SatelliteChannelStudio/releases/latest)
 
 - **v2.0.4:** `1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip` — 1,884,620 بايت (1.80 ميجا)، من قسم Assets في صفحة الإصدار. جواه `SatelliteChannelStudio-win_x64.exe` و`resources.neu`.
 - **SHA-256:** `f73eaa063479b9b337d97bb853b244b28a6b81e767dcf25c371b1b4714d837ea`
