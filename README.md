@@ -6,14 +6,14 @@
 
 Windows app for editing satellite receiver channel files (db15S): open a channel file, see satellites, transponders and channels in one table, edit, clean and sort them, then save a new copy in the format your box reads.
 
-- **الإصدار / Version:** 2.0.1
+- **الإصدار / Version:** 2.0.2
 - **النظام / Platform:** Windows فقط (Windows only) — لا يوجد إصدار لماك أو لينكس.
 - **التثبيت / Install:** فك الضغط وشغّل الـ exe. مفيش تثبيت ومفيش ملفات على النظام.
 
 ## التحميل
 
-- **v2.0.1:** [SatelliteChannelStudio-win-v2.0.1.zip](https://github.com/eeasyytv/satellite-channel-studio/releases/download/v2.0.1/1-SatelliteChannelStudio-win-v2.0.1.zip) — جواه ملفين: `SatelliteChannelStudio-win_x64.exe` و`resources.neu`.
-- **SHA-256:** `a74d7096695489f29af09ce44a364a8ad53f6158ca25bee87e77c0b215d36f6b`
+- **v2.0.2:** [SatelliteChannelStudio-win-v2.0.2.zip](https://github.com/eeasyytv/satellite-channel-studio/releases/download/v2.0.2/1-SatelliteChannelStudio-win-v2.0.2-c10b392b.zip) — جواه ملفين: `SatelliteChannelStudio-win_x64.exe` و`resources.neu`.
+- **SHA-256:** `3cdb8db72ece7e22dc7deb661651586294889f251b145069b2a3b16f0d0bc3ba`
 - الكود متجمّع ومشوّش (code is bundled and obfuscated).
 
 > ⚠️ **الـ exe غير موقّع (unsigned).** أول تشغيل ممكن Windows SmartScreen يظهر تحذير «Windows protected your PC». دوس **More info** ثم **Run anyway**. ده بيحصل مع أي برنامج ويندوز مش موقّع بشهادة توقيع مدفوعة، ومش معناه إن الملف فيه مشكلة.
@@ -78,14 +78,14 @@ Windows app for editing satellite receiver channel files (db15S): open a channel
 
 Satellite Channel Studio is a Windows app for editing satellite receiver channel files (db15S). It reads the satellites, transponders and channels into one table so you can edit, clean, sort and save a new copy in the format your receiver reads.
 
-- **Version:** 2.0.1
+- **Version:** 2.0.2
 - **Platform:** Windows only. No macOS or Linux build.
 - **Install:** unzip and run the exe. No installer, nothing written to the system.
 
 ## Download
 
-- **v2.0.1:** [SatelliteChannelStudio-win-v2.0.1.zip](https://github.com/eeasyytv/satellite-channel-studio/releases/download/v2.0.1/1-SatelliteChannelStudio-win-v2.0.1.zip) contains `SatelliteChannelStudio-win_x64.exe` and `resources.neu`.
-- **SHA-256:** `a74d7096695489f29af09ce44a364a8ad53f6158ca25bee87e77c0b215d36f6b`
+- **v2.0.2:** [SatelliteChannelStudio-win-v2.0.2.zip](https://github.com/eeasyytv/satellite-channel-studio/releases/download/v2.0.2/1-SatelliteChannelStudio-win-v2.0.2-c10b392b.zip) contains `SatelliteChannelStudio-win_x64.exe` and `resources.neu`.
+- **SHA-256:** `3cdb8db72ece7e22dc7deb661651586294889f251b145069b2a3b16f0d0bc3ba`
 - The code is bundled and obfuscated.
 
 > ⚠️ **The exe is unsigned.** On first run Windows SmartScreen may show "Windows protected your PC". Click **More info** → **Run anyway**. This happens with any Windows app without a paid code-signing certificate; it does not mean the file is faulty.
@@ -138,4 +138,3 @@ Satellite Channel Studio is a Windows app for editing satellite receiver channel
 - **Undo** for edits.
 - **Keyboard shortcuts:** the arrow keys move through the channel table a row at a time, a full screen, or to the first and last row. **Enter** confirms a delete, and **Esc** cancels in every dialog.
 - **Full Arabic and English interface**, and open dialogs follow the language button: criteria and scope, the open group, copy selection, the export list and folder, the replace flag, the summary and the move dialog. The channel/satellite dialog stays in its language until you close it, so text you typed there is not lost.
-
