@@ -69,3 +69,84 @@ Windows app for editing satellite receiver channel files (db15S): open a channel
 
 ### 7. استيراد ودمج وتحويل بين الصيغ
 - **استيراد MStar** و**دمج ملف آخر** في الملف المفتوح (لكل واحد مدخل واحد في «استيراد/تصدير»).
+
+---
+
+<a id="english"></a>
+# English
+
+SatelliteChannelStudio is a Windows app for editing satellite receiver channel files (db15S): open a channel file, see satellites, transponders and channels in one table, edit, clean and sort them, then save a new copy in the format your box reads.
+
+- **Version:** 2.0.4
+- **Platform:** Windows 10 and 11 only. There is no macOS or Linux build.
+- **Install:** unzip the file and run the exe. No installer, and no files written to the system.
+- **Program video:** [watch the program running on YouTube](https://youtu.be/jiDxuV06iDE)
+
+## Download
+
+[`1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip`](https://github.com/eeasyytv/SatelliteChannelStudio/releases/download/v2.0.4/1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip) — 1,884,620 bytes (1.80 MB).
+
+- **SHA-256:** `f73eaa063479b9b337d97bb853b244b28a6b81e767dcf25c371b1b4714d837ea`
+- **MD5:** `7dfafe648428a01a5ab14ebe0a9ffb7e`
+- It contains two files: `SatelliteChannelStudio-win_x64.exe` and `resources.neu`.
+- Other releases: [releases page](https://github.com/eeasyytv/SatelliteChannelStudio/releases)
+
+## How to run
+
+1. Unzip the file into a folder on your machine.
+2. Keep `resources.neu` next to `SatelliteChannelStudio-win_x64.exe`; the app loads its interface from that file.
+3. Run `SatelliteChannelStudio-win_x64.exe`. Nothing gets installed, and nothing is written to the system.
+4. The app opens on a start screen; when loading finishes, press the **Enter the app** button.
+5. On the first run Windows SmartScreen may warn you because the exe is not code-signed. If it does: **More info**, then **Run anyway**.
+
+> ⚠️ **The exe is unsigned.** That warning appears with any Windows program that has no paid signing certificate, and it does not mean the file has a problem.
+
+## New in 2.0.4
+
+- **Start screen:** the app opens on a start screen with the logo and a loading bar; when loading finishes it shows a loaded state and an **Enter the app** button.
+- **Quran radio from the start screen:** a "play Quran radio" switch on the start screen.
+- **Radio bar:** a bar that shows the playback state (connecting / playing) and carries a stop button.
+
+## Features
+
+### 1. Open a file, save a new copy
+- Opens **db15S** channel files directly, and reads every satellite, transponder and channel into the table.
+- **Save a new copy** in six formats: `own.bin`, `36x36x92`, `36x36x100`, `36x32x88`, `36x32x92` and `sdx.json`.
+- **Export all formats at once:** pick a folder once, and every format lands in its own file with a fixed suffix (plus an `enigma2` folder), so two files can never collide.
+- The window shows every file it will write, what it will skip and why, **before** it writes anything.
+- An existing file is never replaced unless you tick "replace existing files", and the original file is refused as a save target.
+
+### 2. Channel table: filters, search, columns
+- One table for all channels, with satellite, frequency, polarity, symbol rate and **SID**, and every column sorts.
+- Instant search over names, filters on frequency and satellite, and a work scope (all satellites, the selected ones, or the current tab).
+- A long name is shortened with an ellipsis and the full name shows in the tooltip, so rows never wrap.
+- Sort by frequency or satellite, and the **"file order"** button puts the channels back in the original file order (it appears only when the table is not in file order).
+
+### 3. Add, edit, copy, move
+- **Add** a channel, **edit** any channel, **delete**, **copy** a channel, and **move to another satellite** (the satellite and the frequency change inside the record itself).
+- **Up / down** to move a channel one step, **sort** the channels the way you want, and **apply the order to the file** as a last step.
+- The toolbar follows the work order: add, edit, sort, up, down, move to satellite, copy, clean, delete, import and export.
+- **Undo and redo** in one click.
+
+### 4. Duplicate removal with independent criteria
+- Five separate boxes: **name**, **frequency**, **symbol rate**, **satellite**, **SID**. Whatever you tick has to match, and any mix works.
+- **Allowed difference** on frequency (0-10, default 5) and on symbol rate (0-500, default 100), counted both up and down. Zero on both means an exact match.
+- Frequency means frequency + polarity + symbol rate, because 11747 H is not 11747 V. Satellite means the satellite record itself, so two satellites on the same position stay two.
+- A **live counter** before you apply: how many duplicate groups and how many channels will go, and you can open each group and look at it.
+- **Pick the copy that stays** in each group: oldest, newest, or manual.
+- **Smart pick** prefers HD over SD, plus a **language preference** (Arabic or English).
+- Priority order: your manual pick, then the smart pick, then the language preference, and last the oldest or newest.
+- The run log states the record number, the channel name, the satellite and the frequency.
+
+### 5. Name cleaning and conversion
+- **Convert between Arabic and English** with a reviewed name table inside the app: "convert to English" or "convert to Arabic", with a **preview before applying**.
+- The table needs no side files. Any line you add or edit is stored in a small file next to the app, and your lines win, so updates do not wipe your work.
+- A name that is not in the chosen direction's table stays as it is and is flagged **for review** instead of being guessed.
+- **Tatweel cleanup** removes the old kashida from the whole list.
+- **Add kashida:** puts a kashida between every two joined letters so the name reads better on the receiver screen, and the first letter joins the kashida instead of standing alone. A name that goes over the name field limit (42 characters) gets a review flag instead of a kashida.
+
+### 6. Export with a clear progress indicator
+- During export the logo spins, the text says "exporting: format 3 of 7" with a percentage and a time, and the buttons stay disabled until it finishes, so the interface never freezes and a second click cannot happen.
+
+### 7. Import and merge
+- **MStar import** and **merge another file** into the open file (one entry each under "import/export").
