@@ -84,8 +84,9 @@ SatelliteChannelStudio is a Windows app for editing satellite receiver channel f
 
 ## Download
 
-[`1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip`](https://github.com/eeasyytv/SatelliteChannelStudio/releases/download/v2.0.4/1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip) — 1,884,620 bytes (1.80 MB).
+The latest release is always here: [releases page](https://github.com/eeasyytv/SatelliteChannelStudio/releases/latest)
 
+- **v2.0.4:** `1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip` — 1,884,620 bytes (1.80 MB), from the Assets section of the release page.
 - **SHA-256:** `f73eaa063479b9b337d97bb853b244b28a6b81e767dcf25c371b1b4714d837ea`
 - **MD5:** `7dfafe648428a01a5ab14ebe0a9ffb7e`
 - It contains two files: `SatelliteChannelStudio-win_x64.exe` and `resources.neu`.
