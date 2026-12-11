@@ -6,7 +6,7 @@
 
 Windows app for editing satellite receiver channel files (db15S): open a channel file, see satellites, transponders and channels in one table, edit, clean and sort them, then save a new copy in the format your box reads.
 
-- **الإصدار / Version:** 2.0.4
+- **الإصدار / Version:** 2.0.12
 - **النظام / Platform:** Windows فقط (Windows only) — لا يوجد إصدار لماك أو لينكس.
 - **التثبيت / Install:** فك الضغط وشغّل الـ exe. مفيش تثبيت ومفيش ملفات على النظام.
 - **فيديو البرنامج:** [شاهد البرنامج شغال على يوتيوب](https://youtu.be/jiDxuV06iDE)
@@ -16,9 +16,9 @@ Windows app for editing satellite receiver channel files (db15S): open a channel
 
 أحدث إصدار دايمًا هنا: [صفحة الإصدارات](https://github.com/eeasyytv/SatelliteChannelStudio/releases/latest)
 
-- **v2.0.4:** `1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip` — 1,884,620 بايت (1.80 ميجا)، من قسم Assets في صفحة الإصدار. جواه `SatelliteChannelStudio-win_x64.exe` و`resources.neu`.
-- **SHA-256:** `f73eaa063479b9b337d97bb853b244b28a6b81e767dcf25c371b1b4714d837ea`
-- **MD5:** `7dfafe648428a01a5ab14ebe0a9ffb7e`
+- **v2.0.12:** `1-SatelliteChannelStudio-win-v2.0.12-7ca46fa4.zip` — 1,894,922 بايت (1.81 ميجا)، من قسم Assets في صفحة الإصدار. جواه `SatelliteChannelStudio-win_x64.exe` و`resources.neu`.
+- **SHA-256:** `222de013e238d083ba3ccd78e3feae104e2e07105da7b640f79962750de0e334`
+- **MD5:** `7ca46fa4d9b4a44a7ebdc20658873bdb`
 - البرنامج حزمة مجمّعة في الملفين اللي فوق (Neutralino).
 
 > ⚠️ **الـ exe غير موقّع (unsigned).** أول تشغيل ممكن Windows SmartScreen يظهر تحذير «Windows protected your PC». دوس **More info** ثم **Run anyway**. ده بيحصل مع أي برنامج ويندوز مش موقّع بشهادة توقيع مدفوعة، ومش معناه إن الملف فيه مشكلة.
@@ -77,7 +77,7 @@ Windows app for editing satellite receiver channel files (db15S): open a channel
 
 SatelliteChannelStudio is a Windows app for editing satellite receiver channel files (db15S): open a channel file, see satellites, transponders and channels in one table, edit, clean and sort them, then save a new copy in the format your box reads.
 
-- **Version:** 2.0.4
+- **Version:** 2.0.12
 - **Platform:** Windows 10 and 11 only. There is no macOS or Linux build.
 - **Install:** unzip the file and run the exe. No installer, and no files written to the system.
 - **Program video:** [watch the program running on YouTube](https://youtu.be/jiDxuV06iDE)
@@ -86,9 +86,9 @@ SatelliteChannelStudio is a Windows app for editing satellite receiver channel f
 
 The latest release is always here: [releases page](https://github.com/eeasyytv/SatelliteChannelStudio/releases/latest)
 
-- **v2.0.4:** `1-SatelliteChannelStudio-win-v2.0.4-7dfafe64.zip` — 1,884,620 bytes (1.80 MB), from the Assets section of the release page.
-- **SHA-256:** `f73eaa063479b9b337d97bb853b244b28a6b81e767dcf25c371b1b4714d837ea`
-- **MD5:** `7dfafe648428a01a5ab14ebe0a9ffb7e`
+- **v2.0.12:** `1-SatelliteChannelStudio-win-v2.0.12-7ca46fa4.zip` — 1,894,922 bytes (1.81 MB), from the Assets section of the release page.
+- **SHA-256:** `222de013e238d083ba3ccd78e3feae104e2e07105da7b640f79962750de0e334`
+- **MD5:** `7ca46fa4d9b4a44a7ebdc20658873bdb`
 - It contains two files: `SatelliteChannelStudio-win_x64.exe` and `resources.neu`.
 - Other releases: [releases page](https://github.com/eeasyytv/SatelliteChannelStudio/releases)
 
@@ -102,11 +102,11 @@ The latest release is always here: [releases page](https://github.com/eeasyytv/S
 
 > ⚠️ **The exe is unsigned.** That warning appears with any Windows program that has no paid signing certificate, and it does not mean the file has a problem.
 
-## New in 2.0.4
+## New in 2.0.12
 
-- **Start screen:** the app opens on a start screen with the logo and a loading bar; when loading finishes it shows a loaded state and an **Enter the app** button.
-- **Quran radio from the start screen:** a "play Quran radio" switch on the start screen.
-- **Radio bar:** a bar that shows the playback state (connecting / playing) and carries a stop button.
+- **5,800-channel cap on the Starnet profile:** a file with more than 5,800 channels stops on that profile and opens a trim dialog to pick what goes before you carry on; "export all formats" is refused above the ceiling, and the app's own save format is left alone by the cap.
+- **Zoom control restored:** zoom works again in steps of 70%, 100%, 125% and 150%, with fixed-size controls.
+- **Stale-source guard:** the build refuses to run when a stale `.src` differs from `index.html`.
 
 ## Features
 
